@@ -19,4 +19,5 @@ Per tenere traccia dei file e cartelle creati.
     - .gitkeep
 - report
     - report_provvisorio.md
+
 .gitkeep serve solo finché le cartelle sono vuote e quando vengono aggiunti nuovi file
