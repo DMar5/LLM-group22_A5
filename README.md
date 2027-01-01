@@ -14,7 +14,13 @@ Da dev, ho creato i cinque branch su cui ciascuno di noi può lavorare.
 ## Struttura provvisoria repository
 Per tenere traccia dei file e cartelle creati.
 - src
-    - .gitkeep
+    - core
+        - llm_client.py
+        - model_pipeline.py
+        - run_experiments.py
+        - schema.py
+    - strategies
+        - baseline.py = Implementa strategia A (single-agent model)
 - data
     - .gitkeep
 - report
