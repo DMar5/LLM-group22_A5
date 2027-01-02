@@ -41,19 +41,11 @@ class ExperimentResult:
     profile_id: str
     strategy: StrategyName
     model: str
-    decision: Decision
+    decision: Decision | None
     valid: bool
     n_calls: int # To understanf better how to calculate it in the code
     raw_output: str
-
-# Class for parsed output of the model with a decision
-@dataclass(frozen=True)
-class ParsedOutput:
-    decision: Decision | None
-    valid: bool
-    raw_output: str
-    error_msg: str = ""
-
+    error_msg: str | None = None
 
 # Parses the output of the model and return a ParsedOutput object
 def parse_response(raw_output: str) -> ParsedOutput:
